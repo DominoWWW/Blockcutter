@@ -1,15 +1,15 @@
 {
     "name": "Blockcutter",
     "author": "DominoWWW",
-    "version": "1.2",
+    "version": "1.2.1",
     "require": [
         "bolt"
     ],
     "data_pack": {
         "name": "Blockcutter",
     "description": [{"text":"Convert all blocks to walls, stairs and slab with a stonecutter, back to blocks.","color":"gold"},{"text":"\nby DominoWWW","italic":true,"color":"yellow"}],
-        "min_format": [121, 0],
-        "max_format": [121, 0],
+        "min_format": [129, 0],
+        "max_format": [129, 0],
 
         "zipped": false,
         "load": ["src"]
