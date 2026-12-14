@@ -2,7 +2,6 @@
 # Blockcutter
 
 ## Download: [Modrinth](https://modrinth.com/datapack/blockcutter/version/latest)
-### Minecraft Versions: 26.3 - 26.4
 Adds quality of life features to the stonecutter and more!
 
 ## Features
