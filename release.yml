@@ -1,10 +1,6 @@
 Name: Blockcutter
-version: 1.2.1
-minecraft_version: 26.4
+version: 1.2.2
+minecraft_version: 26.4.1
 notes: |
-  - Added support for new block types: 
-    - Calcite block
-    - Polished calcite
-    - Polished calcite bricks 
-    - Packed ice bricks
-    - Snow bricks
+  - Bump version to 1.2.2
+  - Added support for minecraft 26.4.1
